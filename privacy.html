@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070b14" />
+    <title>Privacy Policy — Idle Agents Tycoon</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #070b14;
+        --card: #0f172a;
+        --border: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --emerald: #34d399;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px 48px;
+        background: radial-gradient(circle at top, #0f1c38 0%, var(--bg) 52%);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .header {
+        margin-bottom: 24px;
+        padding: 22px 24px;
+        border-radius: 18px;
+        background: var(--card);
+        border: 1px solid rgba(56, 189, 248, 0.28);
+        box-shadow: 0 20px 45px rgba(2, 6, 23, 0.65);
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #070b14;
+        background: var(--accent);
+      }
+      h1 {
+        margin: 12px 0 6px;
+        font-size: clamp(1.5rem, 4vw, 2rem);
+        font-weight: 900;
+        color: #ffffff;
+      }
+      .meta {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      section {
+        margin-bottom: 16px;
+        padding: 20px 22px;
+        border-radius: 16px;
+        background: rgba(15, 23, 42, 0.88);
+        border: 1px solid var(--border);
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 1.05rem;
+        font-weight: 800;
+        color: var(--accent);
+      }
+      p {
+        margin: 0 0 10px;
+        font-size: 0.95rem;
+      }
+      p:last-child {
+        margin-bottom: 0;
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 8px;
+        font-size: 0.94rem;
+      }
+      li:last-child {
+        margin-bottom: 0;
+      }
+      strong {
+        color: #ffffff;
+      }
+      .highlight {
+        color: var(--emerald);
+        font-weight: 700;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        margin-top: 24px;
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="header">
+        <span class="badge">Idle Agents Tycoon</span>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 3, 2026 &bull; Developer: Halon Studio</p>
+      </header>
+
+      <section>
+        <h2>1. Offline-First Local Storage</h2>
+        <p>
+          <span class="highlight">All game progress is stored 100% locally offline on your device.</span>
+          Your facility levels, hardware inventory, bots, trophies, settings, and studio themes are
+          persisted locally using Capacitor Preferences (<code>@capacitor/preferences</code>) on
+          Android and browser local storage on Web.
+        </p>
+        <p>
+          We do not require account registration, and Halon Studio does not operate custom remote
+          game servers that collect, profile, or sell your personal gameplay data.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Third-Party SDKs &amp; Data Processed</h2>
+        <p>
+          The Android release integrates the following trusted third-party SDKs solely to provide
+          optional rewarded ads, in-app purchases, and leaderboards. All data transmitted by these
+          SDKs is encrypted in transit (HTTPS/TLS):
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob:</strong> Used exclusively for optional, player-initiated rewarded
+            video advertisements (such as 2x GPU Overclock, Cryo Cooldown, 2x Offline Earnings, and
+            2x Agent Hyper-Sprint). There are no forced interstitial ads. AdMob may collect and
+            share device or advertising identifiers (Advertising ID), approximate IP-based location,
+            ad interaction events, and diagnostic/crash logs for advertising, analytics, and fraud
+            prevention as described in
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+              >Google&rsquo;s Privacy Policy</a
+            >.
+          </li>
+          <li>
+            <strong>Google Play Billing &amp; RevenueCat:</strong> Used to process optional one-time
+            non-consumable Studio Shop purchases (such as Permanent 2x Compute, Executive Starter
+            Pack, and cosmetic Studio Themes) and to verify or restore purchases across reinstalls
+            using anonymous app user IDs, purchase history, and store receipts. Learn more in
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer"
+              >RevenueCat&rsquo;s Privacy Policy</a
+            >.
+          </li>
+          <li>
+            <strong>Google Play Games Services:</strong> Used for optional leaderboards (Global
+            Sectors Conquered, Highest Company Valuation, and Trophies Unlocked) when you choose to
+            sign in with your Google Play Games account. Leaderboard scores and player identifiers
+            are governed by
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+              >Google&rsquo;s Privacy Policy</a
+            >.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Children&rsquo;s Privacy</h2>
+        <p>
+          Idle Agents Tycoon is intended for a general audience aged <strong>13 and older</strong>
+          and is not directed to children under 13 (or under 16 in the European Economic Area
+          without parental consent). We do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Data Deletion, Ad Controls &amp; Your Rights</h2>
+        <p>
+          Because we do not create user accounts or store gameplay data on external servers, you
+          have direct control over your data on your device at any time:
+        </p>
+        <ul>
+          <li>
+            <strong>In-App Reset:</strong> Open <em>Settings &rarr; Reset Save (Day 1)</em> to
+            immediately erase all local game progression.
+          </li>
+          <li>
+            <strong>Uninstall or Clear App Storage:</strong> Clearing app storage in Android System
+            Settings or uninstalling Idle Agents Tycoon permanently removes all local save files.
+          </li>
+          <li>
+            <strong>Advertising Preferences (EEA/GDPR &amp; Global):</strong> You can reset or
+            delete your Advertising ID and manage personalized ads at any time via
+            <em>Android Settings &rarr; Privacy &rarr; Ads</em>.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time if app features or third-party SDKs
+          change. Any updates will be posted on this page with a revised effective date.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy, purchase restoration, or privacy
+          requests, contact Halon Studio at
+          <a href="mailto:halonstudio@gmail.com"> halonstudio@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer>&copy; 2026 Halon Studio &bull; Idle Agents Tycoon</footer>
+    </main>
+  </body>
+</html>
